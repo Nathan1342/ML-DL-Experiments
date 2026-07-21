@@ -2,6 +2,8 @@
 
 Collection of machine learning experiments covering classification and regression tasks using Scikit-Learn and TensorFlow/Keras.
 
+Tasks with Z are parts of: https://github.com/przem85/podstawy_sztucznej_inteligencji/tree/main
+
 ## Z10_A_Perceptron.ipynb — Perceptron Classification
 
 Explores the Perceptron algorithm for binary classification using synthetic `make_moons` data and the Iris dataset.  
